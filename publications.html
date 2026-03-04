@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Publications | RiSH</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    .pub-intro {
+      max-width: 640px;
+      margin: 0 auto 48px auto;
+      text-align: center;
+      color: #6b7280;
+      font-size: 1.05em;
+      line-height: 1.7;
+    }
+
+    .pub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 28px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .pub-card {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: box-shadow 0.25s ease, transform 0.25s ease;
+    }
+
+    .pub-card:hover {
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+      transform: translateY(-3px);
+    }
+
+    .pub-thumbnail {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-bottom: 1px solid #e5e7eb;
+      display: block;
+    }
+
+    .pub-body {
+      padding: 24px;
+    }
+
+    .pub-title {
+      font-size: 1.08em;
+      font-weight: 700;
+      color: #111827;
+      line-height: 1.4;
+      margin: 0 0 8px 0;
+    }
+
+    .pub-authors {
+      font-size: 0.9em;
+      color: #6b7280;
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+
+    .pub-venue {
+      font-size: 0.85em;
+      color: #9ca3af;
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+
+    .pub-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .pub-tag {
+      font-size: 0.78em;
+      font-weight: 500;
+      background: #dbeafe;
+      color: #1d4ed8;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .pub-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .pub-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.88em;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .pub-link-paper {
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .pub-link-paper:hover {
+      background: #1d4ed8;
+      color: #ffffff;
+    }
+
+    .pub-link-code {
+      background: #ffffff;
+      color: #374151;
+      border: 1px solid #d1d5db;
+    }
+
+    .pub-link-code:hover {
+      border-color: #2563eb;
+      color: #2563eb;
+    }
+
+    .pub-empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 60px 20px;
+      color: #9ca3af;
+      font-size: 1.05em;
+    }
+
+    @media (max-width: 480px) {
+      .pub-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .pub-body {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-container">
+      <div class="nav-title">
+        <img src="assets/Logo_trans_color.png" alt="RiSH Logo" class="nav-logo">RiSH
+      </div>
+      <div class="nav-toggle" id="navToggle">&#9776;</div>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#how">How it Works</a></li>
+        <li><a href="index.html#apply">How to Apply</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="index.html#mentors">Mentors</a></li>
+        <li><a href="index.html#success">Success Stories</a></li>
+        <li><a href="index.html#contact">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section>
+    <h2>Publications</h2>
+    <p class="pub-intro">
+      Research published by RiSH scholars under the guidance of our mentors. Each paper represents a student's hard work from idea to publication.
+    </p>
+
+    <div class="pub-grid">
+
+      <!-- Publication Card Example 1 -->
+      <div class="pub-card">
+        <img src="assets/paper_placeholder.png" alt="Paper thumbnail" class="pub-thumbnail">
+        <div class="pub-body">
+          <h3 class="pub-title">Example: Uncertainty-Aware Object Detection in Medical Imaging</h3>
+          <p class="pub-authors">M. Mahmoud, J. Fayyad, N. Bayasi</p>
+          <p class="pub-venue">Conference on Computer Vision, 2026</p>
+          <div class="pub-tags">
+            <span class="pub-tag">Medical Imaging</span>
+            <span class="pub-tag">Computer Vision</span>
+          </div>
+          <div class="pub-links">
+            <a href="#" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">📄 Paper</a>
+            <a href="#" class="pub-link pub-link-code" target="_blank" rel="noopener noreferrer">💻 Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Publication Card Example 2 -->
+      <div class="pub-card">
+        <img src="assets/paper_placeholder.png" alt="Paper thumbnail" class="pub-thumbnail">
+        <div class="pub-body">
+          <h3 class="pub-title">Example: Vision-Language Models for Radiology Report Generation</h3>
+          <p class="pub-authors">M. Elkhiat, N. Bayasi, J. Fayyad</p>
+          <p class="pub-venue">Workshop on AI in Healthcare, 2026</p>
+          <div class="pub-tags">
+            <span class="pub-tag">VLM</span>
+            <span class="pub-tag">Healthcare</span>
+          </div>
+          <div class="pub-links">
+            <a href="#" class="pub-link pub-link-paper" target="_blank" rel="noopener noreferrer">📄 Paper</a>
+            <a href="#" class="pub-link pub-link-code" target="_blank" rel="noopener noreferrer">💻 Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add more pub-cards here as papers are published -->
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div>
+      <span class="footer-info">risescholarshub@gmail.com</span>
+      <span class="footer-info">© 2025 RiSH</span>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.querySelector('nav ul');
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+
+</body>
+</html>
