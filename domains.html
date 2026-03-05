@@ -5,72 +5,73 @@
   <title>Explore Research Domains | RiSH</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     body {
-      background: linear-gradient(135deg, #f9f6f2 0%, #ede3d1 100%);
-      font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
-      color: #392e18;
+      background: #ffffff;
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: #111827;
       margin: 0;
     }
 
     section {
       max-width: 1000px;
       margin: 0 auto;
-      padding: 60px 20px;
+      padding: 80px 24px;
     }
 
     h2 {
       text-align: center;
-      color: #8b7b60;
+      color: #111827;
       margin-bottom: 24px;
       font-size: 2em;
-      font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      letter-spacing: -0.02em;
     }
 
     .domain-intro {
       max-width: 800px;
-      margin: 0 auto 40px auto;
-      font-size: 1.1em;
+      margin: 0 auto 48px auto;
+      font-size: 1.05em;
       line-height: 1.7;
-      color: #5c4a2f;
+      color: #6b7280;
       text-align: center;
       padding: 0 16px;
-      font-family: 'Montserrat', serif;
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
     }
 
     .domain-boxes {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 28px;
+      gap: 20px;
     }
 
     .domain-card {
-      background: #f3ece4;
-      border-radius: 16px;
-      padding: 48px 24px;
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      padding: 44px 24px;
       width: 260px;
-      box-shadow: 0 4px 18px rgba(120, 92, 30, 0.08);
       text-align: center;
-      font-size: 1.15em;
+      font-size: 1.08em;
       font-weight: 600;
-      color: #7d6a49;
-      font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+      color: #111827;
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
       display: flex;
       align-items: center;
       justify-content: center;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      transition: box-shadow 0.25s ease, transform 0.25s ease;
       opacity: 0;
       transform: translateY(20px);
       animation: popin 0.5s forwards;
     }
 
     .domain-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 8px 24px rgba(120, 92, 30, 0.15);
-    }
+      transform: translateY(-4px);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+      border-color: #2563eb;
+    }}
 
     @keyframes popin {
       to {
@@ -92,6 +93,7 @@
         <li><a href="index.html#home">Home</a></li>
         <li><a href="index.html#how">How it Works</a></li>
         <li><a href="index.html#apply">How to Apply</a></li>
+        <li><a href="publications.html">Publications</a></li>
         <li><a href="index.html#mentors">Mentors</a></li>
         <li><a href="index.html#success">Success Stories</a></li>
         <li><a href="index.html#contact">Contact Us</a></li>
@@ -122,7 +124,7 @@
   navToggle.addEventListener('click', () => {
     navLinks.classList.toggle('show');
   });
-    </script>
+  </script>
 
 </body>
 </html>
